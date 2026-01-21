@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Η Συμφωνία – Προσκλητήριο Γάμου</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Roboto Slab', serif;
+    background-color: #0d0d0d;
+    color: #f5f5f5;
+    overflow: hidden;
+}
+
+.slide-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transform: scale(1.05);
+    transition: all 1s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+h1 {
+    font-size: 3em;
+    color: #ffcc00;
+    margin-bottom: 0.2em;
+    text-shadow: 2px 2px 5px #000;
+}
+
+h2 {
+    font-size: 2em;
+    color: #ff4444;
+    margin-bottom: 0.5em;
+    text-shadow: 2px 2px 5px #000;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6em;
+    max-width: 700px;
+    text-shadow: 1px 1px 3px #000;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    color: #0d0d0d;
+    background-color: #ffcc00;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #ffaa00;
+}
+
+audio {
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<!-- Μουσική -->
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-cinematic.mp3" type="audio/mpeg">
+    Το πρόγραμμα περιήγησης δεν υποστηρίζει μουσική.
+</audio>
+
+<div class="slide-container">
+    <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80');">
+        <h1>Η Συμφωνία</h1>
+        <p>Σε έναν κόσμο που δίνει επιλογές… εμείς επιλέξαμε τα πάντα.<br>Δεν είναι απλώς γάμος. Είναι συμφωνία ζωής.</p>
+    </div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80');">
+        <h2>Σκηνή 1 – Η Αρχή</h2>
+        <p>Η ένωση που δεν αμφισβητείται.<br>Λίγα λόγια, μεγάλος σκοπός.<br>Μια απόφαση χωρίς επιστροφή.</p>
+        <p>📅 [Ημερομηνία] &nbsp; ⏰ [Ώρα] &nbsp; 📍 [Χώρος]</p>
+    </div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1526481280695-3adbf0f8d44e?auto=format&fit=crop&w=1950&q=80');">
+        <h2>Σκηνή 2 – Η Συμφωνία</h2>
+        <p>Πάθος, χορός, γέλια και αρκετό ποτό.<br>Όλοι οι μάρτυρες παρόντες.<br>Οι υπογραφές δεσμευτικές.</p>
+        <p><em>Η μόνη μας περιουσία είναι η αγάπη μας… και η υπόσχεση του για πάντα.</em></p>
+    </div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1518606378463-5c055d98f0a0?auto=format&fit=crop&w=1950&q=80');">
+        <h2>Σκηνή 3 – Dress Code & Mood</h2>
+        <p>Κοστούμια, κομψά φορέματα, αυτοπεποίθηση.<br>Η ατμό
